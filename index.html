@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>References · Microbial Biosynthesis of Nanoparticles</title>
+<meta name="claude:search" content="References page for the Beni-Suef University graduation project on microbial biosynthesis of nanoparticles. Searchable list of 126 cited papers with DOI links and copy-citation buttons, styled in navy and gold.">
+<style>
+  :root {
+    --navy-0: #08153a;
+    --navy-1: #0f1f4f;
+    --navy-2: #172a63;
+    --gold: #e3c066;
+    --gold-soft: #f3dc96;
+    --ink: #eef2fb;
+    --ink-dim: #a9b4d6;
+    --line: rgba(227, 192, 102, .28);
+    --card: rgba(255, 255, 255, .045);
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="light"]) { }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: 96px; background: var(--navy-0); color-scheme: dark; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 600px at 50% -200px, rgba(227,192,102,.10), transparent 60%),
+      linear-gradient(180deg, var(--navy-1), var(--navy-0) 70%);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 16px 48px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(8, 21, 58, .92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  header.top .inner {
+    max-width: 520px; margin: 0 auto; padding: 12px 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .seal {
+    flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid var(--gold); display: grid; place-items: center; color: var(--gold);
+  }
+  .seal svg { width: 20px; height: 20px; }
+  .brand { min-width: 0; }
+  .brand .uni {
+    font: 600 12px/1.2 system-ui, -apple-system, "Segoe UI", sans-serif;
+    letter-spacing: .14em; color: var(--gold); text-transform: uppercase;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .brand .dept {
+    font: 400 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--ink-dim); margin-top: 2px;
+  }
+
+  .hero { padding: 28px 4px 18px; }
+  .hero h1 {
+    margin: 0; font-weight: 400; font-size: 26px; line-height: 1.25; color: var(--ink);
+  }
+  .hero p {
+    margin: 10px 0 0; font: 400 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-dim);
+  }
+
+  .search {
+    display: flex; align-items: center; gap: 10px;
+    background: var(--navy-2); border: 1px solid var(--line);
+    border-radius: 999px; padding: 0 16px; height: 50px; margin-top: 8px;
+  }
+  .search svg { width: 18px; height: 18px; color: var(--gold); flex: 0 0 auto; }
+  .search input {
+    flex: 1; min-width: 0; background: transparent; border: 0; outline: none;
+    color: var(--ink); font: 400 15px system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .search input::placeholder { color: var(--ink-dim); }
+  .search:focus-within { border-color: var(--gold); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+  .chip {
+    font: 500 14px system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--gold-soft); background: transparent;
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 9px 16px; cursor: pointer; min-height: 40px;
+  }
+  .chip[aria-pressed="true"] { background: var(--gold); color: var(--navy-0); border-color: var(--gold); }
+  .chip:focus-visible, .btn:focus-visible, .search input:focus-visible { outline: 2px solid var(--gold-soft); outline-offset: 2px; }
+
+  .stats {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    margin: 16px 4px 4px; padding: 14px 16px;
+    border: 1px solid var(--line); border-radius: 16px; background: var(--card);
+    font: 400 14px system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-dim);
+  }
+  .stats b { color: var(--gold); font-weight: 600; }
+  .stats .sep { width: 1px; height: 14px; background: var(--line); }
+
+  .list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+  .ref {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 18px 16px 14px;
+  }
+  .ref-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  .num {
+    width: 34px; height: 34px; border-radius: 50%; background: var(--gold); color: var(--navy-0);
+    display: grid; place-items: center; font: 700 14px system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .year { font: 400 13px system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-dim); }
+  .cite { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink); overflow-wrap: anywhere; }
+  .cite em { color: var(--gold-soft); font-style: italic; }
+  .cite sub, .cite sup { font-size: .75em; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+    font: 500 14px system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-radius: 999px; padding: 8px 14px; cursor: pointer; text-decoration: none;
+    border: 1px solid var(--line); color: var(--gold-soft); background: rgba(227,192,102,.08);
+  }
+  .btn svg { width: 15px; height: 15px; flex: 0 0 auto; }
+  .btn:hover { background: rgba(227,192,102,.18); }
+  .btn.ok { background: var(--gold); color: var(--navy-0); border-color: var(--gold); }
+  .empty {
+    text-align: center; padding: 40px 16px; color: var(--ink-dim);
+    font: 400 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    border: 1px dashed var(--line); border-radius: 20px;
+  }
+  footer.foot {
+    margin-top: 28px; text-align: center; color: var(--ink-dim);
+    font: 400 13px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+  .hero { position: relative; text-align: center; padding: 30px 4px 22px; overflow: hidden; }
+  .hero > * { position: relative; z-index: 1; }
+  .hero .particles { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+  .particles i {
+    position: absolute; bottom: -10px; width: var(--s); height: var(--s); border-radius: 50%;
+    background: radial-gradient(circle, #fff3c4 0%, var(--gold) 60%, transparent 70%);
+    opacity: 0; animation: rise var(--d) linear var(--delay) infinite;
+  }
+  @keyframes rise {
+    0% { transform: translate(0, 0); opacity: 0; }
+    15% { opacity: .9; }
+    100% { transform: translate(var(--dx), -420px); opacity: 0; }
+  }
+  .hero h1 {
+    font-family: "Playfair Display", Georgia, serif; font-weight: 700;
+    font-size: 36px; line-height: 1.15; margin: 0 auto; max-width: 340px;
+    background: linear-gradient(180deg, #fff1bf 0%, #e3c066 55%, #b8891f 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero .lead { font: 400 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); margin: 14px auto 0; max-width: 340px; }
+  .hero .supervised { font: 400 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink-dim); margin: 12px auto 0; max-width: 340px; }
+  .hero .supervised b { color: var(--gold); font-weight: 600; }
+  .divider { display: flex; align-items: center; gap: 12px; margin: 22px auto; max-width: 340px; }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+  .divider::after { background: linear-gradient(90deg, var(--gold), transparent); }
+  .divider svg { width: 16px; height: 16px; color: var(--gold); flex: 0 0 auto; }
+  .cta { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .pill {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-width: 230px; min-height: 48px; padding: 12px 22px; border-radius: 999px; cursor: pointer;
+    font: 600 16px system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: var(--gold-soft); background: rgba(8,21,58,.6); border: 1px solid var(--gold);
+  }
+  .pill svg { width: 18px; height: 18px; flex: 0 0 auto; }
+  .pill:hover { background: rgba(227,192,102,.14); }
+  .pill.primary {
+    color: #1a1305; border: 0;
+    background: linear-gradient(135deg, #f7e29a 0%, #e3c066 50%, #c99a2e 100%);
+    box-shadow: 0 0 0 0 rgba(227,192,102,.55);
+    animation: glow 2.4s ease-in-out infinite;
+  }
+  .pill.primary:hover { filter: brightness(1.06); }
+  @keyframes glow {
+    0%, 100% { box-shadow: 0 0 18px rgba(227,192,102,.35); }
+    50% { box-shadow: 0 0 34px rgba(227,192,102,.75); }
+  }
+  .sparkle { position: absolute; width: 14px; height: 14px; color: var(--gold-soft); animation: twinkle 2.6s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.1); } }
+  dialog {
+    width: min(340px, calc(100vw - 32px)); border: 1px solid var(--line); border-radius: 22px;
+    background: var(--navy-1); color: var(--ink); padding: 22px 18px; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+  }
+  dialog::backdrop { background: rgba(4,10,30,.7); }
+  dialog h2 { margin: 0 0 14px; font: 700 20px "Playfair Display", Georgia, serif; color: var(--gold); text-align: center; }
+  dialog img { display: block; width: 100%; max-width: 280px; margin: 0 auto; background: #fff; padding: 10px; border-radius: 14px; }
+  dialog ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; max-height: 50vh; overflow: auto; font: 400 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  dialog li { padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+  .close { margin: 16px auto 0; display: block; }
+  @media (prefers-reduced-motion: reduce) { .particles, .sparkle, .pill.primary { display: none; animation: none !important; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M6 11v4.5c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V11"/><path d="M22 9v5"/></svg>
+    </div>
+    <div class="brand">
+      <div class="uni">Beni-Suef University · Graduation Project</div>
+      <div class="dept">Biochemistry &amp; Microbiology</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="particles" aria-hidden="true">
+      <i style="left:43%;--s:4px;--d:6.6s;--delay:-8.6s;--dx:22px"></i>
+      <i style="left:70%;--s:3px;--d:6.5s;--delay:-8.5s;--dx:2px"></i>
+      <i style="left:29%;--s:3px;--d:5.3s;--delay:-5.2s;--dx:-15px"></i>
+      <i style="left:13%;--s:7px;--d:6.7s;--delay:-1.6s;--dx:-23px"></i>
+      <i style="left:30%;--s:7px;--d:8.8s;--delay:-3.8s;--dx:-5px"></i>
+      <i style="left:8%;--s:4px;--d:5.2s;--delay:-1.3s;--dx:-12px"></i>
+      <i style="left:55%;--s:4px;--d:7.2s;--delay:-3.9s;--dx:5px"></i>
+      <i style="left:89%;--s:4px;--d:5.4s;--delay:-3.9s;--dx:-18px"></i>
+      <i style="left:49%;--s:3px;--d:7.2s;--delay:-8.4s;--dx:-27px"></i>
+      <i style="left:81%;--s:4px;--d:7.0s;--delay:-4.2s;--dx:19px"></i>
+      <i style="left:42%;--s:6px;--d:7.3s;--delay:-4.9s;--dx:-11px"></i>
+      <i style="left:33%;--s:4px;--d:7.8s;--delay:-6.8s;--dx:6px"></i>
+      <i style="left:40%;--s:7px;--d:7.0s;--delay:-5.9s;--dx:-2px"></i>
+      <i style="left:38%;--s:7px;--d:8.9s;--delay:-7.9s;--dx:-4px"></i>
+      <i style="left:23%;--s:5px;--d:5.6s;--delay:-4.6s;--dx:-28px"></i>
+      <i style="left:87%;--s:3px;--d:8.1s;--delay:-3.8s;--dx:26px"></i>
+      <i style="left:42%;--s:5px;--d:7.8s;--delay:-3.7s;--dx:7px"></i>
+      <i style="left:60%;--s:3px;--d:8.4s;--delay:-0.5s;--dx:0px"></i>
+      <i style="left:91%;--s:3px;--d:5.2s;--delay:-2.7s;--dx:11px"></i>
+      <i style="left:75%;--s:6px;--d:6.1s;--delay:-5.5s;--dx:12px"></i>
+      <i style="left:46%;--s:3px;--d:8.8s;--delay:-5.8s;--dx:9px"></i>
+      <i style="left:16%;--s:6px;--d:5.2s;--delay:-2.1s;--dx:-22px"></i>
+      <i style="left:96%;--s:4px;--d:6.6s;--delay:-0.7s;--dx:1px"></i>
+      <i style="left:12%;--s:4px;--d:6.8s;--delay:-4.1s;--dx:26px"></i>
+      <i style="left:19%;--s:6px;--d:8.5s;--delay:-6.5s;--dx:-4px"></i>
+      <i style="left:47%;--s:6px;--d:8.8s;--delay:-7.6s;--dx:-19px"></i>
+    </div>
+    <div class="sparkle" style="left:12%;top:18%" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.6 4.1 2.1 6.7L12 15.6 6.5 19.6l2.1-6.7L3 8.8h6.8z"/></svg></div>
+    <div class="sparkle" style="right:10%;top:44%;animation-delay:1.1s" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.6 4.1 2.1 6.7L12 15.6 6.5 19.6l2.1-6.7L3 8.8h6.8z"/></svg></div>
+    <h1>Microbial Biosynthesis of Nanoparticles</h1>
+    <p class="lead">Antimicrobial and antibiofilm activities, mechanisms, and biomedical applications.</p>
+    <p class="supervised">Supervised by <b>Dr. Amira Mohamed</b> — Department of Botany and Microbiology</p>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.8H21l-5.6 4.1 2.1 6.7L12 15.6 6.5 19.6l2.1-6.7L3 8.8h6.8z"/></svg></div>
+    <div class="cta">
+      <button class="pill primary" id="celebrate" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg>Celebrate Graduation</button>
+      <button class="pill" id="openTeam" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.5 3.5-5.5 7-5.5s6.2 2 7 5.5"/></svg>Research Team</button>
+      <button class="pill" id="openQr" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v3"/></svg>QR Code Card</button>
+    </div>
+  </section>
+
+  <dialog id="teamDlg" aria-labelledby="teamTitle">
+    <h2 id="teamTitle">Research Team</h2>
+    <ol>
+        <li>Philopateer Monsef Youssef Eskander</li>
+        <li>George Tharwat Farouk</li>
+        <li>Yara Mohamed Sayed Abd El Fadeel</li>
+        <li>Marina Hany Makram</li>
+        <li>Marvy Hany Helal</li>
+        <li>Albair Emil Aziz</li>
+        <li>Youana Nady Attia</li>
+        <li>Sant Nady Ebrahim</li>
+        <li>Ereny Refaat Samoul</li>
+        <li>Kyrillos Emad Makram</li>
+        <li>Mohraiel Reda Saleh</li>
+        <li>Andrawes Alfy Alexan</li>
+        <li>Amir Samuel Mahrous</li>
+        <li>Lavina Morkos Mansour</li>
+        <li>Samuel Morkos Sobhy</li>
+    </ol>
+    <button class="pill close" type="button" data-close>Close</button>
+  </dialog>
+
+  <dialog id="qrDlg" aria-labelledby="qrTitle">
+    <h2 id="qrTitle">QR Code Card</h2>
+    <img alt="QR code linking to this references page" src="data:image/png;base64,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">
+    <button class="pill close" type="button" data-close>Close</button>
+  </dialog>
+
+  <label class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Search by author, title, journal" autocomplete="off" aria-label="Search references">
+  </label>
+
+  <div class="chips" role="group" aria-label="Filter references">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="recent" aria-pressed="false">Recent</button>
+    <button class="chip" data-f="classic" aria-pressed="false">Classic</button>
+    <button class="chip" data-f="doi" aria-pressed="false">With DOI</button>
+  </div>
+
+  <div class="stats" aria-live="polite">
+    <span>Total: <b id="total"></b> references</span>
+    <span class="sep" aria-hidden="true"></span>
+    <span>Showing: <b id="shown"></b></span>
+  </div>
+
+  <ol class="list" id="list"></ol>
+  <div class="empty" id="empty" hidden>No references match your search.</div>
+
+  <footer class="foot">Click Copy Citation to paste any entry into your document.</footer>
+</main>
+
+<script>
+const REFS = [{"year": 2021, "text": "Abdelaziz, A. M., Dacrory, S., Hashem, A. H., Attia, M. S., Hasanin, M. S., Fouda, H. M., Kamel, S., &amp; El-Saied, H. (2021). Protective role of zinc oxide nanoparticles based hydrogel against wilt disease of pepper plant. <em>Biocatal Agric Biotechnol, 35<\/em>, 102083.", "doi": "https://doi.org/10.1016/j.bcab.2021.102083"}, {"year": 2020, "text": "Abdollahnia, M., Makhdoumi, A., Mashreghi, M., &amp; Eshghi, H. (2020). Exploring the potentials of halophilic prokaryotes from a solar saltern for synthesizing nanoparticles: The case of silver and selenium. <em>PLoS ONE, 15<\/em>(3), e0229886.", "doi": "https://doi.org/10.1371/journal.pone.0229886"}, {"year": 2003, "text": "Ahmad, A., Mukherjee, P., Senapati, S., Mandal, D., Khan, M., Kumar, R., et al. (2003a). Extracellular biosynthesis of silver nanoparticles using the fungus <em>Fusarium oxysporum<\/em>. <em>Colloids and Surfaces B: Biointerfaces, 28<\/em>(4), 313–318. 00174-1)", "doi": "https://doi.org/10.1016/s0927-7765(02"}, {"year": 2003, "text": "Ahmad, A., Senapati, S., Khan, M. I., Kumar, R., &amp; Sastry, M. (2003b). Extracellular biosynthesis of monodisperse gold nanoparticles by a novel extremophilic actinomycete, <em>Thermomonospora<\/em> sp. <em>Langmuir, 19<\/em>(8), 3550–3553.", "doi": "https://doi.org/10.1021/la026772l"}, {"year": 2016, "text": "Ahmed, S., Ahmad, M., Swami, B. L., &amp; Ikram, S. (2016). A review on plants extract mediated synthesis of silver nanoparticles for antimicrobial applications: A green expertise. <em>Journal of Advanced Research, 7<\/em>(1), 17–28.", "doi": "https://doi.org/10.1016/j.jare.2015.02.007"}, {"year": 2020, "text": "Ahmed, T., Shahid, M., Noman, M., Niazi, M. B. K., Mahmood, F., Manzoor, I., Zhang, Y., Li, B., Yang, Y., Yan, C., &amp; Chen, J. (2020). Silver nanoparticles synthesized by using <em>Bacillus<\/em><em> cereus<\/em> SZT1 ameliorated the damage of bacterial leaf blight pathogen in rice. <em>Pathogens, 9<\/em>(3), 160.", "doi": "https://doi.org/10.3390/pathogens9030160"}, {"year": 2018, "text": "Ahn, E. Y., Hwang, S. J., Choi, M. J., Cho, S., Lee, H. J., &amp; Park, Y. (2018). Upcycling of jellyfish (<em>Nemopilema nomurai<\/em>) sea wastes as highly valuable reducing agents for green synthesis of gold nanoparticles and their antitumor and anti-inflammatory activity. <em>Artif Cells Nanomed Biotechnol, 46<\/em>(sup2), 1127–1136.", "doi": "https://doi.org/10.1080/21691401.2018.1480490"}, {"year": 2012, "text": "Albanese, A., Tang, P. S., &amp; Chan, W. C. W. (2012). The effect of nanoparticle size, shape, and surface chemistry on biological systems. <em>Annual Review of Biomedical Engineering, 14<\/em>, 1–16.", "doi": "https://doi.org/10.1146/annurev-bioeng-071811-150124"}, {"year": 2020, "text": "Almatroudi, A. (2020). Silver nanoparticles: synthesis, characterisation and biomedical applications. <em>Biology, 15<\/em>(1), 819–839.", "doi": "https://doi.org/10.1515/biol-2020-0094"}, {"year": 2004, "text": "Armendariz, V., Herrera, I., Peralta-Videa, J. R., Jose-Yacaman, M., Troiani, H., Santiago, P., et al. (2004). Size controlled gold nanoparticle formation by <em>Avena sativa<\/em> biomass: Use of plants in nanobiotechnology. <em>Journal of Nanoparticle Research, 6<\/em>, 377–382.", "doi": "https://doi.org/10.1007/s11051-004-0741-4"}, {"year": 2016, "text": "Ashajyothi, C., et al. (2016). Biogenic copper and zinc oxide nanoparticles against multidrug resistant ESKAPE pathogens. <em>Microbial Pathogenesis, 99<\/em>, 196–205.", "doi": null}, {"year": 2009, "text": "Auffan, M., Rose, J., Bottero, J.-Y., Lowry, G. V., Jolivet, J.-P., &amp; Wiesner, M. R. (2009). Towards a definition of inorganic nanoparticles from an environmental, health and safety perspective. <em>Nature Nanotechnology, 4<\/em>(10), 634–641.", "doi": "https://doi.org/10.1038/nnano.2009.242"}, {"year": 2014, "text": "Azizi, S., Ahmad, M. B., Namvar, F., &amp; Mohamad, R. (2014). Green biosynthesis and characterization of zinc oxide nanoparticles using brown marine macroalga <em>Sargassum muticum<\/em> aqueous extract. <em>Materials Letters, 116<\/em>, 275–277.", "doi": "https://doi.org/10.1016/j.matlet.2013.11.038"}, {"year": 2021, "text": "Badawy, A. A., Abdelfattah, N. A. H., Salem, S. S., Awad, M. F., &amp; Fouda, A. (2021). Efficacy assessment of biosynthesized copper oxide nanoparticles (CuO-NPs) on stored grain insects and their impacts on morphological and physiological traits of wheat (<em>Triticum aestivum<\/em> L.) plant. <em>Biology, 10<\/em>(3), 233.", "doi": "https://doi.org/10.3390/biology10030233"}, {"year": 2021, "text": "Bahrulolum, H., Nooraei, S., Javanshir, N., Tarrahimofrad, H., Mirbagheri, V. S., Easton, A. J., &amp; Ahmadian, G. (2021). Green synthesis of metal nanoparticles using microorganisms and their application in the agrifood sector. <em>J Nanobiotechnol, 19<\/em>, 86.", "doi": "https://doi.org/10.1186/s12951-021-00834-3"}, {"year": 2022, "text": "Balaji, S., &amp; Shanmugam, V. K. (2022). Enhanced antibiofilm activity of endophytic bacteria mediated zirconium nanoparticles. <em>Biointerface Res Appl Chem, 12<\/em>, 74–82.", "doi": "https://doi.org/10.33263/briac121.074082"}, {"year": 2020, "text": "Bandeira, M., Giovanela, M., Roesch-Ely, M., Devine, D. M., &amp; da Silva Crespo, J. (2020). Green synthesis of zinc oxide nanoparticles: A review of the synthesis methodology and mechanism of formation. <em>Sustainable Chemistry and Pharmacy, 15<\/em>, 100223.", "doi": "https://doi.org/10.1016/j.scp.2020.100223"}, {"year": 2020, "text": "Bayda, S., Adeel, M., Tuccinardi, T., Cordani, M., &amp; Rizzolio, F. (2020). The history of nanoscience and nanotechnology: From chemical–physical applications to nanomedicine. <em>Molecules, 25<\/em>(1), 112.", "doi": "https://doi.org/10.3390/molecules25010112"}, {"year": 2016, "text": "Bhattacharjee, S. (2016). DLS and zeta potential: What they are and what they are not? <em>Journal of Controlled Release, 235<\/em>, 337–351.", "doi": "https://doi.org/10.1016/j.jconrel.2016.06.017"}, {"year": 2022, "text": "Bogas, A. C., Henrique Rodrigues, S., Gonçalves, M. O., De Assis, M., Longo, E., &amp; Paiva De Sousa, C. (2022). Endophytic microorganisms from the tropics as biofactories for the synthesis of metal-based nanoparticles: Healthcare applications. <em>Front Nanotechnol, 4<\/em>, 823236.", "doi": "https://doi.org/10.3389/fnano.2022.823236"}, {"year": 2019, "text": "Botha, T. L., Elemike, E. E., Horn, S., Onwudiwe, D. C., Giesy, J. P., &amp; Wepener, V. (2019). Cytotoxicity of Ag, Au and Ag-Au bimetallic nanoparticles prepared using golden rod (Solidago canadensis) plant extract. <em>Sci Rep<\/em>, 9(1), 4169.", "doi": "https://doi.org/10.1038/s41598-019-40816-y"}, {"year": 2005, "text": "Burda, C., Chen, X., Narayanan, R., &amp; El-Sayed, M. A. (2005). Chemistry and properties of nanocrystals of different shapes. <em>Chemical Reviews, 105<\/em>, 1025–1102.", "doi": "https://doi.org/10.1021/cr030063a"}, {"year": 2022, "text": "Chandrakala, V., Aruna, V., &amp; Angajala, G. (2022). Review on metal nanoparticles as nanocarriers: Current challenges and perspectives in drug delivery systems. <em>Emerg Mater, 5<\/em>, 1593–1615.", "doi": "https://doi.org/10.1007/s42247-021-00335-x"}, {"year": 2022, "text": "Chen, X., et al. (2022). Silver nanoparticles as effective anti-adhesion coatings for medical implants. <em>Biomaterials Science, 45<\/em>(2), 234–245.", "doi": null}, {"year": 2020, "text": "Clarance, P., Luvankar, B., Sales, J., Khusro, A., Agastian, P., Tack, J.-C., Al Khulaifi, M. M., AL-Shwaiman, H. A., Elgorban, A. M., Syed, A., &amp; Kim, H.-J. (2020). Green synthesis and characterization of gold nanoparticles using endophytic fungi <em>Fusarium solani<\/em> and its in-vitro anticancer and biomedical applications. <em>Saudi J Biol Sci, 27<\/em>, 706–712.", "doi": "https://doi.org/10.1016/j.sjbs.2019.12.026"}, {"year": 2018, "text": "Costa, O. Y. A., Raaijmakers, J. M., &amp; Kuramae, E. E. (2018). Microbial extracellular polymeric substances: Ecological function and impact on soil aggregation. <em>Frontiers in Microbiology, 9<\/em>, 1636.", "doi": "https://doi.org/10.3389/fmicb.2018.01636"}, {"year": 2023, "text": "Da Cunha, M. G., et al. (2023). Bactericidal effectiveness of biogenic silver nanoparticles against MDR Enterobacteriaceae. <em>Frontiers in Cellular and Infection Microbiology, 13<\/em>, 1145620.", "doi": null}, {"year": 2017, "text": "Dahoumane, S. A., Mechouet, M., Wijesekera, K., Filipe, C. D. M., Sicard, C., Bazylinski, D. A., et al. (2017). Algae-mediated biosynthesis of inorganic nanomaterials as a promising route in nanobiotechnology - a review. <em>Green Chemistry, 19<\/em>(3), 552–587.", "doi": "https://doi.org/10.1039/c6gc02346k"}, {"year": 2016, "text": "Dakal, T. C., Kumar, A., Majumdar, R. S., &amp; Yadav, V. (2016). Mechanistic basis of antimicrobial actions of silver nanoparticles. <em>Frontiers in Microbiology, 7<\/em>, Article 1831.", "doi": "https://doi.org/10.3389/fmicb.2016.01831"}, {"year": 2011, "text": "Dhillon, G. S., Brar, S. K., Kaur, S., &amp; Verma, M. (2011). Green approach for nanoparticle biosynthesis by fungi: Current trends and applications. <em>Critical Reviews in Biotechnology, 32<\/em>(1), 49–73.", "doi": "https://doi.org/10.3109/07388551.2010.550568"}, {"year": 2005, "text": "Durán, N., Marcato, P. D., Alves, O. L., De Souza, G. I., &amp; Esposito, E. (2005). Mechanistic aspects of biosynthesis of silver nanoparticles by several <em>Fusarium oxysporum<\/em> strains. <em>Journal of Nanobiotechnology, 3<\/em>(1).", "doi": "https://doi.org/10.1186/1477-3155-3-8"}, {"year": 2020, "text": "Eid, A. M., Fouda, A., Niedbała, G., Hassan, S. E.-D., Salem, S. S., Abdo, A. M., Hetta, H. F., &amp; Shaheen, T. I. (2020). Endophytic <em>Streptomyces laurentii<\/em> mediated green synthesis of Ag-NPs with antibacterial and anticancer properties for developing functional textile fabric properties. <em>Antibiotics, 9<\/em>(10), 641.", "doi": "https://doi.org/10.3390/antibiotics9100641"}, {"year": 2020, "text": "Elgamouz, A., Idriss, H., Nassab, C., Bihi, A., Bajou, K., Hasan, K., Abu Haija, M., &amp; Patole, S. P. (2020). Green synthesis, characterization, antimicrobial, anti-cancer, and optimization of colorimetric sensing of hydrogen peroxide of algae extract capped silver nanoparticles. <em>Nanomaterials, 10<\/em>, 1861.", "doi": "https://doi.org/10.3390/nano10091861"}, {"year": 2023, "text": "Eswaran, A., Muthukrishnan, S., Mathaiyan, M., Pradeepkumar, S., Mari, K. R., &amp; Manogaran, P. (2023). Green synthesis, characterization and hepatoprotective activity of silver nanoparticles synthesized from pre-formulated Liv-Pro-08 poly-herbal formulation. <em>Appl Nanosci, 13<\/em>(3), 2315–2327.", "doi": "https://doi.org/10.1007/s13204-021-01945-x"}, {"year": 2007, "text": "Freestone, I., Meeks, N., Sax, M., &amp; Higgitt, C. (2007). The Lycurgus Cup: A Roman nanotechnology. <em>Gold Bulletin, 40<\/em>(4), 270–277.", "doi": "https://doi.org/10.1007/bf03215599"}, {"year": 2014, "text": "Fu, P. P., Xia, Q., Hwang, H.-M., Ray, P. C., &amp; Yu, H. (2014). Mechanisms of nanotoxicity: Generation of reactive oxygen species. <em>Journal of Food and Drug Analysis, 22<\/em>(1), 64–75.", "doi": "https://doi.org/10.1016/j.jfda.2014.01.005"}, {"year": 2006, "text": "Gericke, M., &amp; Pinches, A. (2006). Biological synthesis of metal nanoparticles. <em>Hydrometallurgy, 83<\/em>, 132–140.", "doi": "https://doi.org/10.1016/j.hydromet.2006.03.019"}, {"year": 2022, "text": "Goda, R. M., et al. (2022). Combating bacterial biofilm formation in urinary catheter by green silver nanoparticle. <em>Antibiotics, 11<\/em>(4), 495.", "doi": "https://doi.org/10.3390/antibiotics11040495"}, {"year": 2014, "text": "Golinska, P., Wypij, M., Ingle, A. P., Gupta, I., Dahm, H., &amp; Rai, M. (2014). Biogenic synthesis of metal nanoparticles from actinomycetes: Biomedical applications and cytotoxicity. <em>Applied Microbiology and Biotechnology, 98<\/em>(19), 8083–8097.", "doi": "https://doi.org/10.1007/s00253-014-5953-7"}, {"year": 2019, "text": "Gour, A., &amp; Jain, N. K. (2019). Advances in green synthesis of nanoparticles. <em>Artificial Cells, Nanomedicine, and Biotechnology, 47<\/em>, 844–851.", "doi": "https://doi.org/10.1080/21691401.2019.1577878"}, {"year": 2020, "text": "Hamida, R. S., Abdelmeguid, N. E., Ali, M. A., Bin-Meferij, M. M., &amp; Khalil, M. I. (2020a). Synthesis of silver nanoparticles using a novel cyanobacteria <em>Desertifilum<\/em> sp. extract: Their antibacterial and cytotoxicity effects. <em>Int J Nanomedicine, 15<\/em>, 49–63.", "doi": "https://doi.org/10.2147/ijn.s238575"}, {"year": 2020, "text": "Hamida, R. S., Ali, M. A., Goda, D. A., &amp; Al-Zaban, M. I. (2020b). Lethal mechanisms of <em>Nostoc<\/em>-synthesized silver nanoparticles against different pathogenic bacteria. <em>International Journal of Nanomedicine, 15<\/em>, 10499–10517.", "doi": "https://doi.org/10.2147/IJN.S289243"}, {"year": 2022, "text": "Hashem, A. H., Shehabeldine, A. M., Ali, O. M., &amp; Salem, S. S. (2022b). Synthesis of chitosan-based gold nanoparticles: Antimicrobial and wound-healing activities. <em>Polymers, 14<\/em>(11), 2293.", "doi": "https://doi.org/10.3390/polym14112293"}, {"year": 2026, "text": "Hasib, A., Sultan, M. H., El-Sheikh, H. H., Hendy, M. H., &amp; Hashem, A. H. (2026). Sustainable synthesis of mono-, bi- and tri-metallic nanoparticles using endophytic fungi: Characterization and different applications. <em>RSC Adv, 16<\/em>, 34469–34493.", "doi": "https://doi.org/10.1039/d6ra03354g"}, {"year": 2025, "text": "Hayat, F., Khan, S. A., Khan, M., Khan, Z., Kim, H.-Y., Qadeer, A., Alzahrani, K. J., Alzahrani, F. M., &amp; Hamayun, M. (2025). Biological activity of silver nanoparticles synthesized from untapped secondary metabolites of Olea europea endophytic <em>Bacillus<\/em> amyloliquefaciens. <em>PLoS ONE<\/em>, 20(5), e0321134.", "doi": "https://doi.org/10.1371/journal.pone.0321134"}, {"year": 2018, "text": "Hua, S., de Matos, M. B., Metselaar, J. M., &amp; Storm, G. (2018). Current trends and challenges in the clinical translation of nanoparticulate nanomedicines: Pathways for translational development and commercialization. <em>Frontiers in Pharmacology<\/em>, 9, 790.", "doi": "https://doi.org/10.3389/fphar.2018.00790"}, {"year": 2014, "text": "Hulkoti, N. I., &amp; Taranath, T. (2014). Biosynthesis of nanoparticles using microbes-A review. <em>Colloids and Surfaces B: Biointerfaces, 121<\/em>, 474–483.", "doi": "https://doi.org/10.1016/j.colsurfb.2014.05.027"}, {"year": 2021, "text": "Huq, M. A., &amp; Akter, S. (2021). Bacterial mediated rapid and facile synthesis of silver nanoparticles and their antimicrobial efficacy against pathogenic microorganisms. <em>Materials, 14<\/em>(10), 2615.", "doi": "https://doi.org/10.3390/ma14102615"}, {"year": 2019, "text": "Husain, S., Afreen, S., Hemlata, Yasin, D., Afzal, B., &amp; Fatma, T. (2019). Cyanobacteria as a bioreactor for synthesis of silver nanoparticles—an effect of different reaction conditions on the size of nanoparticles and their dye decolorization ability. <em>J Microbiol Methods, 162<\/em>, 77–82.", "doi": "https://doi.org/10.1016/j.mimet.2019.05.011"}, {"year": 2019, "text": "Ibrahim, E., Fouad, H., Zhang, M., Zhang, Y., Qiu, W., Yan, C., Li, B., Mo, J., &amp; Chen, J. (2019). Biosynthesis of silver nanoparticles using endophytic bacteria and their role in inhibition of rice pathogenic bacteria and plant growth promotion. <em>RSC Adv, 9<\/em>, 29293–29299.", "doi": "https://doi.org/10.1039/c9ra04246f"}, {"year": 2011, "text": "Iravani, S. (2011). Green synthesis of metal nanoparticles using plants. <em>Green Chemistry, 13<\/em>, 2638.", "doi": "https://doi.org/10.1039/c1gc15386b"}, {"year": 2014, "text": "Iravani, S., Korbekandi, H., Mirmohammadi, S. V., &amp; Zolfaghari, B. (2014). Synthesis of silver nanoparticles: Chemical, physical and biological methods. <em>Research in Pharmaceutical Sciences, 9<\/em>(6), 385–406.", "doi": null}, {"year": 2012, "text": "Jayaseelan, C., Rahuman, A. A., Kirthi, A. V., Marimuthu, S., Santhoshkumar, T., Bagavan, A., et al. (2012). Novel microbial route to synthesize ZnO nanoparticles using <em>Aeromonas hydrophila<\/em> and their activity against pathogenic bacteria and fungi. <em>Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 90<\/em>, 78–84.", "doi": "https://doi.org/10.1016/j.saa.2012.01.006"}, {"year": 2024, "text": "Jiang, H., Li, L., Li, Z., &amp; Chu, X. (2024). Metal-based nanoparticles in antibacterial application in biomedical field: Current development and potential mechanisms. <em>Biomedical Microdevices, 26<\/em>(1), 12.", "doi": "https://doi.org/10.1007/s10544-023-00686-8"}, {"year": 2019, "text": "Johnson, M. E., et al. (2019). Mechanisms of reactive oxygen species generation by zinc oxide nanoparticles against <em>Pseudomonas aeruginosa<\/em> biofilms. <em>Antimicrobial Agents and Chemotherapy, 63<\/em>(10), e0089–19.", "doi": null}, {"year": 2019, "text": "Khan, I., Saeed, K., &amp; Khan, I. (2019). Nanoparticles: Properties, applications and toxicities. <em>Arabian Journal of Chemistry, 12<\/em>(7), 908–931.", "doi": "https://doi.org/10.1016/j.arabjc.2017.05.011"}, {"year": 2023, "text": "Khan, S. A., et al. (2023). Bactericidal evaluation and MIC determination of biogenic AgNPs against ESKAPE pathogens. <em>Microbiology Spectrum, 11<\/em>(2), e03421–22.", "doi": null}, {"year": 2010, "text": "Kittler, S., Greulich, C., Diendorf, J., Köller, M., &amp; Epple, M. (2010). Toxicity of silver nanoparticles increases during storage because of slow dissolution under release of silver ions. <em>Chemistry of Materials, 22<\/em>, 4548–4554.", "doi": "https://doi.org/10.1021/cm100023p"}, {"year": 1999, "text": "Klaus, T., Joerger, R., Olsson, E., &amp; Granqvist, C. G. (1999). Silver-based crystalline nanoparticles, microbially fabricated. <em>Proceedings of the National Academy of Sciences, 96<\/em>(24), 13611–13614.", "doi": "https://doi.org/10.1073/pnas.96.24.13611"}, {"year": 2021, "text": "Kotrange, H., Najda, A., Bains, A., Gruszecki, R., Chawla, P., &amp; Tosif, M. M. (2021). Metal and metal oxide nanoparticle as a novel antibiotic carrier for the direct delivery of antibiotics. <em>Int J Mol Sci<\/em>, 22, 9596.", "doi": "https://doi.org/10.3390/ijms22179596"}, {"year": 2003, "text": "Kowshik, M., Ashtaputre, S., Kharrazi, S., Vogel, W., Urban, J., Kulkarni, S. K., et al. (2003). Extracellular synthesis of silver nanoparticles by a silver-tolerant yeast strain MKY3. <em>Nanotechnology, 14<\/em>(1), 95–100.", "doi": "https://doi.org/10.1088/0957-4484/14/1/321"}, {"year": 2010, "text": "Krishnaraj, C., Jagan, E. G., Rajasekar, S., Selvakumar, P., Kalaichelvan, P. T., &amp; Mohan, N. (2010). Synthesis of silver nanoparticles using <em>Acalypha indica<\/em> leaf extracts and its antibacterial activity against water borne pathogens. <em>Colloids and Surfaces B: Biointerfaces, 76<\/em>, 50–56.", "doi": "https://doi.org/10.1016/j.colsurfb.2009.10.008"}, {"year": 2014, "text": "Kulkarni, N., &amp; Muddapur, U. (2014). Biosynthesis of metal nanoparticles: A review. <em>Journal of Nanotechnology, 2014<\/em>, 1–8.", "doi": "https://doi.org/10.1155/2014/510246"}, {"year": 2019, "text": "Lee, K. X., et al. (2019). Shape-dependent antibacterial activity of biogenic gold nanoparticles. <em>ACS Omega, 4<\/em>(12), 15010–15020.", "doi": null}, {"year": 2007, "text": "Lengke, M. F., Fleet, M. E., &amp; Southam, G. (2007). Biosynthesis of silver nanoparticles by filamentous cyanobacteria from a silver(I) nitrate complex. <em>Langmuir, 23<\/em>, 2694–2699.", "doi": "https://doi.org/10.1021/la0613124"}, {"year": 2010, "text": "Liu, J., &amp; Hurt, R. H. (2010). Ion release kinetics and particle persistence in aqueous nano-silver colloids. <em>Environmental Science &amp; Technology, 44<\/em>(6), 2169–2175.", "doi": "https://doi.org/10.1021/es9035557"}, {"year": 2012, "text": "Ma, R., Levard, C., Marinakos, S. M., Cheng, Y., Liu, J., Michel, F. M., Brown, G. E., &amp; Lowry, G. V. (2012). Size-controlled dissolution of organic-coated silver nanoparticles. <em>Environmental Science &amp; Technology, 46<\/em>(2), 752–759.", "doi": "https://doi.org/10.1021/es201686j"}, {"year": 2012, "text": "Magiorakos, A. P., et al. (2012). Multidrug-resistant, extensively drug-resistant and pandrug-resistant bacteria: An international expert proposal for interim standard definitions for acquired resistance. <em>Clinical Microbiology and Infection, 18<\/em>(3), 268–281.", "doi": "https://doi.org/10.1111/j.1469-0691.2011.03570.x"}, {"year": 2024, "text": "Mendes, C. R., et al. (2024). Nano-bio interface dynamics of surface-capped biogenic nanoparticles. <em>Colloids and Surfaces B: Biointerfaces, 233<\/em>, 113650.", "doi": null}, {"year": 2023, "text": "Menichetti, A., et al. (2023). Interfacial electron transfer and localized oxidative stress induced by biogenic nanoparticles. <em>Nano Today, 48<\/em>, 101740.", "doi": null}, {"year": 2023, "text": "Miron, A., Giurcaneanu, C., Mihai, M. M., Beiu, C., Voiculescu, V. M., Popescu, M. N., Soare, E., &amp; Popa, L. G. (2023). Antimicrobial biomaterials for chronic wound care. <em>Pharmaceutics, 15<\/em>(6), 1606.", "doi": "https://doi.org/10.3390/pharmaceutics15061606"}, {"year": 2021, "text": "Mitchell, M. J., Billingsley, M. M., Haley, R. M., Wechsler, M. E., Peppas, N. A., &amp; Langer, R. (2021). Engineering precision nanoparticles for drug delivery. <em>Nature Reviews Drug Discovery, 20<\/em>(2), 101–124.", "doi": "https://doi.org/10.1038/s41573-020-0090-8"}, {"year": 2008, "text": "Mohanpuria, P., Rana, N. K., &amp; Yadav, S. K. (2008). Biosynthesis of nanoparticles: Technological concepts and future applications. <em>Journal of Nanoparticle Research, 10<\/em>, 507–517.", "doi": "https://doi.org/10.1007/s11051-007-9275-x"}, {"year": 2020, "text": "Mohd Yusof, H., Abdul Rahman, N., Mohamad, R., Zaidan, U. H., &amp; Samsudin, A. A. (2020a). Biosynthesis of zinc oxide nanoparticles by cell-biomass and supernatant of <em>Lactobacillus plantarum<\/em> TA4 and its antibacterial and biocompatibility properties. <em>Scientific Reports, 10<\/em>(1).", "doi": "https://doi.org/10.1038/s41598-020-76402-w"}, {"year": 2020, "text": "Mohd Yusof, H., Mohamad, R., Zaidan, U. H., &amp; Rahman, N. A. (2020b). Sustainable microbial cell nanofactory for zinc oxide nanoparticles production by zinc-tolerant probiotic <em>Lactobacillus plantarum<\/em> strain TA4. <em>Microbial Cell Factories, 19<\/em>(1).", "doi": "https://doi.org/10.1186/s12934-020-1279-6"}, {"year": 2018, "text": "Mourdikoudis, S., Pallares, R. M., &amp; Thanh, N. T. K. (2018). Characterization techniques for nanoparticles: Comparison and complementarity upon studying nanoparticle properties. <em>Nanoscale, 10<\/em>(27), 12871–12934.", "doi": "https://doi.org/10.1039/c8nr02278j"}, {"year": 2001, "text": "Mukherjee, P., Ahmad, A., Mandal, D., Senapati, S., Sainkar, S. R., Khan, M. I., et al. (2001). Bioreduction of AuCl<sub>4<\/sub><sup>-<\/sup> ions by the fungus, <em>Verticillium<\/em> sp. and surface trapping of the gold nanoparticles formed. <em>Angewandte Chemie International Edition, 40<\/em>(19), 3585. 40:19%3C3585::aid-anie3585%3E3.0.co;2-k)", "doi": "https://doi.org/10.1002/1521-3773(20011001"}, {"year": 2016, "text": "Mukherjee, S., Sau, S., Madhuri, D., Bollu, V. S., Madhusudana, K., Sreedhar, B., Banerjee, R., &amp; Patra, C. R. (2016). Green synthesis and characterization of monodispersed gold nanoparticles: Toxicity study, delivery of doxorubicin and its biodistribution in mouse model. <em>J Biomed Nanotechnol, 12<\/em>(1), 165–181.", "doi": "https://doi.org/10.1166/jbn.2016.2141"}, {"year": 2022, "text": "Mustapha, T., Misni, N., Ithnin, N. R., Daskum, A. M., &amp; Unyah, N. Z. (2022). A review on plants and microorganisms mediated synthesis of silver nanoparticles, role of plants metabolites and applications. <em>International Journal of Environmental Research and Public Health, 19<\/em>(2), 674.", "doi": "https://doi.org/10.3390/ijerph19020674"}, {"year": 2010, "text": "Narayanan, K. B., &amp; Sakthivel, N. (2010). Biological synthesis of metal nanoparticles by microbes. <em>Advances in Colloid and Interface Science, 156<\/em>(1–2), 1–13.", "doi": "https://doi.org/10.1016/j.cis.2010.02.001"}, {"year": 2017, "text": "Polívková, M., Hubáček, T., Staszek, M., Švorčík, V., &amp; Siegel, J. (2017). Antimicrobial treatment of polymeric medical devices by silver nanomaterials and related technology. <em>International Journal of Molecular Sciences, 18<\/em>(2), 419.", "doi": "https://doi.org/10.3390/ijms18020419"}, {"year": 2012, "text": "Prabhu, S., &amp; Poulose, E. K. (2012). Silver nanoparticles: Mechanism of antimicrobial action, synthesis, medical applications, and toxicity effects. <em>International Nano Letters, 2<\/em>, 32.", "doi": "https://doi.org/10.1186/2228-5326-2-32"}, {"year": 1998, "text": "Pratsinis, S. E. (1998). Flame aerosol synthesis of ceramic powders. <em>Progress in Energy and Combustion Science, 24<\/em>, 197–219. 00028-2)", "doi": "https://doi.org/10.1016/s0360-1285(97"}, {"year": 2019, "text": "Qais, F. A., et al. (2019). Antibiofilm and anti-virulence potential of biogenic silver nanoparticles against MDR pathogens. <em>Microbial Pathogenesis, 127<\/em>, 210–220.", "doi": null}, {"year": 2021, "text": "Qamer, S., et al. (2021). Systematic review on biosynthesis of silver nanoparticles and antibacterial activities: Application and theoretical perspectives. <em>Molecules, 26<\/em>(16), 5057.", "doi": "https://doi.org/10.3390/molecules26165057"}, {"year": 2021, "text": "Qin, Z., Zheng, Y., Wang, Y., Du, T., Li, C., Wang, X., &amp; Jiang, H. (2021). Versatile roles of silver in Ag-based nanoalloys for antibacterial applications. <em>Coord Chem Rev, 449<\/em>, 214218.", "doi": "https://doi.org/10.1016/j.ccr.2021.214218"}, {"year": 2021, "text": "Rafeeq, C., Paul, E., Vidya Saagar, E., &amp; Manzur Ali, P. (2021). Mycosynthesis of zinc oxide nanoparticles using <em>Pleurotus floridanus<\/em> and optimization of process parameters. <em>Ceramics International, 47<\/em>(9), 12375–12380.", "doi": "https://doi.org/10.1016/j.ceramint.2021.01.091"}, {"year": 2016, "text": "Ramasamy, M., &amp; Lee, J. (2016). Recent nanotechnology approaches for prevention and treatment of biofilm-associated infections on medical devices. <em>BioMed Research International, 2016<\/em>, 1851242.", "doi": "https://doi.org/10.1155/2016/1851242"}, {"year": 2020, "text": "Ranjani, S., Shariq Ahmed, M., Adnan, M., Senthil Kumar, N., Ruckmani, K., &amp; Hemalatha, S. (2020). Synthesis, characterization and applications of endophytic fungal nanoparticles. <em>Inorganic and Nano-Metal Chemistry<\/em>, 51(2), 280–287.", "doi": "https://doi.org/10.1080/24701556.2020.1784231"}, {"year": 2021, "text": "Rather, M. A., Gupta, K., &amp; Mandal, M. (2021). Microbial biofilm: formation, architecture, antibiotic resistance, and control strategies. <em>Brazilian Journal of Microbiology, 52<\/em>(4), 1701–1718.", "doi": "https://doi.org/10.1007/s42770-021-00624-x"}, {"year": 2013, "text": "Reidy, B., Haase, A., Luch, A., Dawson, K. A., &amp; Lynch, I. (2013). Mechanisms of silver nanoparticle release, transformation and toxicity: A critical review of current knowledge and recommendations for future studies and applications. <em>Materials, 6<\/em>(6), 2295–2350.", "doi": "https://doi.org/10.3390/ma6062295"}, {"year": 2006, "text": "Roduner, E. (2006). Size matters: Why nanomaterials are different. <em>Chemical Society Reviews, 35<\/em>(7), 583–592.", "doi": "https://doi.org/10.1039/b502142c"}, {"year": 2021, "text": "Sachin, K., &amp; Karn, S. K. (2021). Microbial fabricated nanosystems: Applications in drug delivery and targeting. <em>Front Chem, 9<\/em>, 617353.", "doi": "https://doi.org/10.3389/fchem.2021.617353"}, {"year": 2020, "text": "Salem, S. S., EL-Belely, E. F., Niedbała, G., Alnoman, M. M., Hassan, S. E.-D., Eid, A. M., Shaheen, T. I., Elkelish, A., &amp; Fouda, A. (2020). Bactericidal and in-vitro cytotoxic efficacy of silver nanoparticles (Ag-NPs) fabricated by endophytic actinomycetes and their use as coating for the textile fabrics. <em>Nanomaterials, 10<\/em>(10), 2082.", "doi": "https://doi.org/10.3390/nano10102082"}, {"year": 2021, "text": "Salem, S. S., &amp; Fouda, A. (2021). Green synthesis of metallic nanoparticles and their prospective biotechnological applications: An overview. <em>Biological Trace Element Research, 199<\/em>, 344–370.", "doi": "https://doi.org/10.1007/s12011-020-02138-3"}, {"year": 2022, "text": "Salem, S. S. (2022). Bio-fabrication of selenium nanoparticles using baker's yeast extract and its antimicrobial efficacy on food borne pathogens. <em>Appl Biochem Biotechnol, 194<\/em>(5), 1898–1910.", "doi": "https://doi.org/10.1007/s12010-022-03809-8"}, {"year": 2022, "text": "Salem, S. S., Ali, O. M., Reyad, A. M., Abd-Elsalam, K. A., &amp; Hashem, A. H. (2022). <em>Pseudomonas indica<\/em>-mediated silver nanoparticles: Antifungal and antioxidant biogenic tool for suppressing mucormycosis fungi. <em>J Fungi, 8<\/em>(2), 126.", "doi": "https://doi.org/10.3390/jof8020126"}, {"year": 2011, "text": "Sangeetha, G., Rajeshwari, S., &amp; Venckatesh, R. (2011). Green synthesis of zinc oxide nanoparticles by <em>Aloe barbadensis<\/em> Miller leaf extract: Structure and optical properties. <em>Materials Research Bulletin, 46<\/em>(12), 2560–2566.", "doi": "https://doi.org/10.1016/j.materresbull.2011.07.046"}, {"year": 2021, "text": "Sanjivkumar, M., Silambarasan, T., Ananthi, S., &amp; ThangaTharani, K. (2021). Biosynthesis and characterization of zinc oxide nanoparticles from an estuarine-associated actinobacterium <em>Streptomyces<\/em> spp. and its biotherapeutic applications. <em>Archives of Microbiology, 204<\/em>(1).", "doi": "https://doi.org/10.1007/s00203-021-02609-8"}, {"year": 2014, "text": "Sarkar, A., Ghosh, M., &amp; Sil, P. C. (2014). Nanotoxicity: Oxidative stress mediated toxicity of metal and metal oxide nanoparticles. <em>J Nanosci Nanotechnol, 14<\/em>(1), 730–743.", "doi": "https://doi.org/10.1166/jnn.2014.8752"}, {"year": 2022, "text": "Scandorieiro, S., Rodrigues, B. C. D., Nishio, E. K., Panagio, L. A., de Oliveira, A. G., Durán, N., Nakazato, G., &amp; Kobayashi, R. K. T. (2022). Biogenic silver nanoparticles strategically combined with <em>Origanum vulgare<\/em> derivatives: Antibacterial mechanism of action and effect on multidrug-resistant strains. <em>Frontiers in Microbiology, 13<\/em>, 842600.", "doi": "https://doi.org/10.3389/fmicb.2022.842600"}, {"year": 2020, "text": "Sengul, A. B., &amp; Asmatulu, E. (2020). Toxicity of metal and metal oxide nanoparticles: a review. <em>Environ Chem Lett<\/em>, 18, 1659–1683.", "doi": "https://doi.org/10.1007/s10311-020-01033-6"}, {"year": 2019, "text": "Seqqat, R., Blaney, L., Quesada, D., Kumar, B., &amp; Cumbal, L. (2019). Nanoparticles for environment, engineering, and nanomedicine. <em>J Nanotechnol, 2019<\/em>, 2850723.", "doi": "https://doi.org/10.1155/2019/2850723"}, {"year": 2026, "text": "Shariff, M. Z., Mallegowda, D. G., Ningegowda, R., &amp; Kameshwar, V. H. (2026). Endophyte-mediated biosynthesis of biogenic nanoparticles: Mechanisms and biomedical applications. <em>Arch Microbiol, 208<\/em>, 99.", "doi": "https://doi.org/10.1007/s00203-025-04618-3"}, {"year": 2016, "text": "Singh, P., Kim, Y. J., Zhang, D., &amp; Yang, D. C. (2016). Biological synthesis of nanoparticles from plants and microorganisms. <em>Trends in Biotechnology, 34<\/em>(7), 588–599.", "doi": "https://doi.org/10.1016/j.tibtech.2016.02.006"}, {"year": 2017, "text": "Slavin, Y. N., Asnis, J., Häfeli, U. O., &amp; Bach, H. (2017). Metal nanoparticles: Understanding the mechanisms behind antibacterial activity. <em>Journal of Nanobiotechnology, 15<\/em>, Article 65.", "doi": "https://doi.org/10.1186/s12951-017-0308-z"}, {"year": 2009, "text": "Song, J. Y., &amp; Kim, B. S. (2009). Rapid biological synthesis of silver nanoparticles using plant leaf extracts. <em>Bioprocess and Biosystems Engineering, 32<\/em>, 79–84.", "doi": "https://doi.org/10.1007/s00449-008-0224-6"}, {"year": 2017, "text": "Su, H., Li, S., Jin, Y., Xian, Z. Y., Yang, D., Zhou, W., Mangaran, F., Leung, F., Sithamparanathan, G., &amp; Kerman, K. (2017). Nanomaterial-based biosensors for biological detections. <em>Adv Health Care Technol, 3<\/em>, 19–29.", "doi": "https://doi.org/10.2147/ahct.s94025"}, {"year": 2015, "text": "Suganya, K. U., Govindaraju, K., Ganesh Kumar, V., Stalin Dhas, T., Karthick, V., Singaravelu, G., &amp; Elanchezhiyan, M. (2015). Blue green alga mediated synthesis of gold nanoparticles and its antibacterial efficacy against Gram-positive organisms. <em>Mater Sci Eng C, 47<\/em>, 351–356.", "doi": "https://doi.org/10.1016/j.msec.2014.11.043"}, {"year": 2025, "text": "Sultan, M. A., &amp; Saleh, T. A. (2025). Size- and shape-controlled synthesis of gold nanoparticles for ESKAPE pathogen inhibition. <em>Journal of Molecular Liquids, 395<\/em>, 123890.", "doi": null}, {"year": 2014, "text": "Tamayo, L. A., et al. (2014). Copper polymer nanocomposites: An alternative to combat microbial infections. <em>Materials Science and Engineering: C, 40<\/em>, 411–426.", "doi": null}, {"year": 2008, "text": "Tao, A. R., Habas, S., &amp; Yang, P. (2008). Shape control of colloidal metal nanocrystals. <em>Small, 4<\/em>, 310–325.", "doi": "https://doi.org/10.1002/smll.200701295"}, {"year": 2010, "text": "Thakkar, K. N., Mhatre, S. S., &amp; Parikh, R. Y. (2010). Biological synthesis of metallic nanoparticles. <em>Nanomedicine: Nanotechnology, Biology and Medicine, 6<\/em>, 257–262.", "doi": "https://doi.org/10.1016/j.nano.2009.07.002"}, {"year": 2024, "text": "Vanlalveni, C., et al. (2024). A review of microbes mediated biosynthesis of silver nanoparticles and their enhanced antimicrobial activities. <em>Heliyon, 10<\/em>(11), e32333.", "doi": "https://doi.org/10.1016/j.heliyon.2024.e32333"}, {"year": 2019, "text": "Vijayan, R., Joseph, S., &amp; Mathew, B. (2019). Anticancer, antimicrobial, antioxidant, and catalytic activities of green-synthesized silver and gold nanoparticles using <em>Bauhinia purpurea<\/em> leaf extract. <em>Bioprocess Biosyst Eng, 42<\/em>(2), 305–319.", "doi": "https://doi.org/10.1007/s00449-018-2035-8"}, {"year": 2005, "text": "Wagner, J., &amp; Köhler, J. M. (2005). Continuous synthesis of gold nanoparticles in a microreactor. <em>Nano Letters, 5<\/em>, 685–691.", "doi": "https://doi.org/10.1021/nl050097t"}, {"year": 2016, "text": "Wan, G., et al. (2016). Ultrastructural membrane disruption and intracellular ion release of biogenic AgNPs on bacterial strains. <em>Biomaterials, 98<\/em>, 110–121.", "doi": null}, {"year": 2017, "text": "Wang, L., Hu, C., &amp; Shao, L. (2017). The antimicrobial activity of nanoparticles: Present situation and prospects for the future. <em>International Journal of Nanomedicine, 12<\/em>, 1227–1249.", "doi": "https://doi.org/10.2147/ijn.s121956"}, {"year": 2009, "text": "Xia, Y., Xiong, Y., Lim, B., &amp; Skrabalak, S. E. (2009). Shape-controlled synthesis of metal nanocrystals: Simple chemistry meets complex physics? <em>Angewandte Chemie International Edition, 48<\/em>, 60–103.", "doi": "https://doi.org/10.1002/anie.200802248"}, {"year": 2011, "text": "Xiu, Z., Ma, J., &amp; Alvarez, P. J. J. (2011). Differential effect of common ligands and molecular oxygen on antimicrobial activity of silver nanoparticles versus silver ions. <em>Environmental Science &amp; Technology, 45<\/em>(20), 9003–9008.", "doi": "https://doi.org/10.1021/es201918f"}, {"year": 2012, "text": "Xiu, Z., Zhang, Q., Puppala, H. L., Colvin, V. L., &amp; Alvarez, P. J. J. (2012). Negligible particle-specific antibacterial activity of silver nanoparticles. <em>Nano Letters, 12<\/em>(8), 4271–4275.", "doi": "https://doi.org/10.1021/nl301934w"}, {"year": 2023, "text": "Yadav, R., Kumar, M., &amp; Tomar, R. S. (2023). Revisiting the microbial biosynthesis of metal nanoparticles and their applications. <em>J Appl Pharm Sci, 13<\/em>(07), 013–031.", "doi": "https://doi.org/10.7324/JAPS.2023.89282"}, {"year": 2012, "text": "Yang, X., Gondikas, A. P., Marinakos, S. M., Auffan, M., Liu, J., Hsu-Kim, H., &amp; Meyer, J. N. (2012). Mechanism of silver nanoparticle toxicity is dependent on dissolved silver and surface coating in <em>Caenorhabditis elegans<\/em>. <em>Environmental Science &amp; Technology, 46<\/em>(2), 1119–1127.", "doi": "https://doi.org/10.1021/es202417t"}, {"year": 2022, "text": "Yao, S., Hao, L., Zhou, R., Jin, Y., Huang, J., &amp; Wu, C. (2022). Multispecies biofilms in fermentation: Biofilm formation, microbial interactions, and communication. <em>Comprehensive Reviews in Food Science and Food Safety, 21<\/em>(4), 3346–3375.", "doi": "https://doi.org/10.1111/1541-4337.12991"}, {"year": 2023, "text": "Zhao, A., Sun, J., &amp; Liu, Y. (2023). Understanding bacterial biofilms: From definition to treatment strategies. <em>Frontiers in Cellular and Infection Microbiology, 13<\/em>, 1137947.", "doi": "https://doi.org/10.3389/fcimb.2023.1137947"}, {"year": 2021, "text": "Zou, L., Zhu, F., Long, Ze, &amp; Huang, Y. (2021). Bacterial extracellular electron transfer: A powerful route to the green biosynthesis of inorganic nanomaterials for multifunctional applications. <em>Journal of Nanobiotechnology, 19<\/em>(1).", "doi": "https://doi.org/10.1186/s12951-021-00868-7"}];
+const LINK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>';
+const COPY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+
+const state = { filter: 'all', query: '' };
+const list = document.getElementById('list');
+const empty = document.getElementById('empty');
+const qInput = document.getElementById('q');
+
+function esc(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function plain(html) { const d = document.createElement('div'); d.innerHTML = html; return d.textContent; }
+
+REFS.forEach((r, i) => { r.n = i + 1; r.plain = plain(r.text); r.citeText = r.plain.trim(); });
+
+function matches(r) {
+  if (state.filter === 'recent' && !(r.year >= 2020)) return false;
+  if (state.filter === 'classic' && !(r.year < 2020)) return false;
+  if (state.filter === 'doi' && !r.doi) return false;
+  if (state.query) {
+    const hay = (r.plain + ' ' + (r.doi || '') + ' ' + r.year).toLowerCase();
+    return state.query.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+  }
+  return true;
+}
+
+function render() {
+  const shown = REFS.filter(matches);
+  list.innerHTML = shown.map(r => `
+    <li class="ref">
+      <div class="ref-head">
+        <span class="num">${r.n}</span>
+      </div>
+      <p class="cite">${r.text}</p>
+      <div class="actions">
+        ${r.doi ? `<a class="btn" href="${esc(r.doi)}" target="_blank" rel="noopener noreferrer">${LINK}DOI Link</a>` : ''}
+        <button class="btn" data-copy="${r.n}" type="button">${COPY}Copy Citation</button>
+      </div>
+    </li>`).join('');
+  document.getElementById('total').textContent = REFS.length;
+  document.getElementById('shown').textContent = shown.length;
+  empty.hidden = shown.length > 0;
+}
+
+list.addEventListener('click', e => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  const ref = REFS[Number(btn.dataset.copy) - 1];
+  const done = () => {
+    btn.classList.add('ok');
+    btn.lastChild.textContent = 'Copied';
+    setTimeout(() => { btn.classList.remove('ok'); btn.lastChild.textContent = 'Copy Citation'; }, 1500);
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = ref.citeText; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch (_) {}
+    ta.remove();
+  };
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(ref.citeText).then(done, fallback);
+  } else { fallback(); }
+});
+
+document.querySelector('.chips').addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (!chip) return;
+  state.filter = chip.dataset.f;
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
+  render();
+});
+
+qInput.addEventListener('input', () => { state.query = qInput.value.trim(); render(); });
+
+
+const $ = id => document.getElementById(id);
+$('openTeam').addEventListener('click', () => $('teamDlg').showModal());
+$('openQr').addEventListener('click', () => $('qrDlg').showModal());
+document.querySelectorAll('dialog').forEach(d => {
+  d.addEventListener('click', e => { if (e.target === d || e.target.dataset.close !== undefined) d.close(); });
+});
+$('celebrate').addEventListener('click', () => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const hero = document.querySelector('.hero');
+  for (let k = 0; k < 40; k++) {
+    const p = document.createElement('i');
+    const s = 4 + Math.random() * 6;
+    p.style.cssText = `left:${40 + Math.random() * 20}%;bottom:45%;--s:${s}px;--d:${1.6 + Math.random()}s;--delay:0s;--dx:${(Math.random() - .5) * 260}px`;
+    p.style.animationIterationCount = '1';
+    hero.appendChild(p);
+    setTimeout(() => p.remove(), 2800);
+  }
+});
+
+render();
+</script>
+</body>
+</html>
